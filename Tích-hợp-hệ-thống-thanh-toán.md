@@ -23,7 +23,7 @@
 
 4. <b>SMS</b>: Là hình thức thanh toán cho phép người dùng nhắn tin trực tiếp đến nhà mạng để thanh toán cho ứng dụng của Nhà phát triển.
 
-   <b> Các mệnh giá (cho tất các các loại thẻ):</b>
+   <b> Các mệnh giá:</b>
     - 1.000 VND<br/>
     - 2.000 VND<br/>
     - 3.000 VND<br/>
